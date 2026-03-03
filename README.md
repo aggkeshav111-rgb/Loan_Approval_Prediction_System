@@ -1,4 +1,4 @@
-q# This project is a complete Machine Learning pipeline for predicting whether a loan application will be approved or not based on applicant details.
+# This project is a complete Machine Learning pipeline for predicting whether a loan application will be approved or not based on applicant details.
 The project includes data preprocessing, handling missing values, exploratory data analysis (EDA), feature engineering, and model training.
 
 # Features
