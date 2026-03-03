@@ -3,28 +3,28 @@ The project includes data preprocessing, handling missing values, exploratory da
 
 # Features
 Data Cleaning & Preprocessing
-Handling Missing Values using SimpleImputer
-Exploratory Data Analysis (EDA) with visualizations
-Encoding Categorical Variables
-Train-Test Split
-Model Training & Evaluation
-Class Balance Visualization
+<br>Handling Missing Values using SimpleImputer
+<br>Exploratory Data Analysis (EDA) with visualizations
+<br>Encoding Categorical Variables
+<br>Train-Test Split
+<br>Model Training & Evaluation
+<br>Class Balance Visualization
 
 # Technologies Used
 Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Scikit-learn
+<br>Pandas
+<br>NumPy
+<br>Matplotlib
+<br>Seaborn
+<br>Scikit-learn
 
 # Workflow
 Load Dataset (loan_approval_data.csv)
-Handle Missing Values (Mean for numerical, Most Frequent for categorical)
-Perform EDA
-Prepare features & target variable
-Train Machine Learning Model
-Evaluate Performance
+<br>Handle Missing Values (Mean for numerical, Most Frequent for categorical)
+<br>Perform EDA
+<br>Prepare features & target variable
+<br>Train Machine Learning Model
+<br>Evaluate Performance
 
 # Objective
 To build a predictive model that helps financial institutions automate the loan approval decision-making process.
