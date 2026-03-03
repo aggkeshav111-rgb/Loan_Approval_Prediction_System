@@ -8,7 +8,8 @@ Data Cleaning & Preprocessing
 <br>Encoding Categorical Variables
 <br>Train-Test Split
 <br>Model Training & Evaluation
-<br>Class Balance Visualization
+<br>Class Balance 
+<br>Visualization
 
 # Technologies Used
 Python
